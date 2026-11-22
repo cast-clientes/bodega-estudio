@@ -27,7 +27,7 @@ fi
 h="$ESTUDIO_VPS_ALIAS" r="$ESTUDIO_VPS_RUTA"
 remoto() {
   # Dentro del contenedor si está corriendo; si no, en el clon del VPS.
-  ssh "$h" "if docker ps --format '{{.Names}}' 2>/dev/null | grep -qx '$ESTUDIO_VPS_CONTENEDOR'; then docker exec -w /estudio '$ESTUDIO_VPS_CONTENEDOR' bash -lc $(printf '%q' "$1"); else cd '$r' && bash -lc $(printf '%q' "$1"); fi"
+  ssh "$h" "if docker ps --format '{{.Names}}' 2>/dev/null | grep -qx '$ESTUDIO_VPS_CONTENEDOR'; then docker exec -w /estudio '$ESTUDIO_VPS_CONTENEDOR' bash -c $(printf '%q' "$1"); else cd '$r' && bash -lc $(printf '%q' "$1"); fi"
 }
 case "$accion" in
   info)
