@@ -54,8 +54,10 @@ if [ -z "$host" ]; then
   exec "$py" "$aqui/medir_pieza.py" "$mp4" --nombre "$nombre" --out "$out" "${refarg[@]}" "${extra[@]}"
 fi
 
-# Remoto: carpeta temporal propia en el servidor, que se borra al terminar.
-tmp=$(ssh "$host" 'mktemp -d "${MEDIR_TMP:-/tmp}/medir-pieza.XXXXXX"')
+# Remoto: carpeta temporal propia en el VPS, que se borra al terminar. Va dentro de trabajo/ del clon para
+# que el contenedor bodega-estudio (que tiene numpy y scipy) la vea en /estudio/trabajo.
+base_tmp="${MEDIR_TMP:-$ESTUDIO_VPS_RUTA/trabajo}"
+tmp=$(ssh "$host" "mkdir -p '$base_tmp' && mktemp -d '$base_tmp/medir-pieza.XXXXXX'")
 case "$tmp" in */medir-pieza.*) ;; *) echo "carpeta temporal inesperada: $tmp" >&2; exit 1 ;; esac
 trap 'ssh "$host" "rm -r -- \"$tmp\""' EXIT
 ssh "$host" "mkdir -p '$tmp/scripts/critica' '$tmp/scripts/referentes' '$tmp/out'"
@@ -75,14 +77,16 @@ if [ -n "$ref" ]; then
   fi
 fi
 set +e
-ssh "$host" "cd '$tmp' && python3 scripts/critica/medir_pieza.py '$nombre.mp4' --nombre '$nombre' --out out $refarg ${extra[*]:-}"
+orden="python3 scripts/critica/medir_pieza.py '$nombre.mp4' --nombre '$nombre' --out out $refarg ${extra[*]:-}"
+dentro="/estudio/trabajo/${tmp##*/}"
+ssh "$host" "if docker ps --format '{{.Names}}' 2>/dev/null | grep -qx '$ESTUDIO_VPS_CONTENEDOR' && [ '$base_tmp' = '$ESTUDIO_VPS_RUTA/trabajo' ]; then docker exec -w '$dentro' '$ESTUDIO_VPS_CONTENEDOR' bash -c $(printf '%q' "$orden"); else cd '$tmp' && $orden; fi"
 codigo=$?
 set -e
 # Primero se trae el paquete completo; solo si llegó bien se reemplaza lo que había.
 paquete=$(mktemp)
 if ssh "$host" "tar -C '$tmp/out' -cf - ." >"$paquete" && tar -tf "$paquete" >/dev/null 2>&1; then
   rm -rf "$out/tiras" "$out/estados"
-  tar -C "$out" -xf "$paquete"
+  tar -C "$out" -mxf "$paquete"
   rm -f "$paquete"
   echo "resultados en $out"
 else
