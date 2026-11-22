@@ -16,5 +16,10 @@ WORKDIR /estudio
 COPY studio/package.json studio/package-lock.json studio/
 RUN cd studio && npm ci --no-audit --no-fund && npx remotion browser ensure
 
+# Corre como `node` (uid 1000, el mismo de `deploy` en el VPS) para que los renders y temporales del volumen
+# queden del usuario del VPS y no de root.
+RUN chown -R node:node /estudio
+USER node
+
 # El código entra por volumen (ver docker-compose.yml); el contenedor queda vivo para `docker exec`.
 CMD ["sleep", "infinity"]
