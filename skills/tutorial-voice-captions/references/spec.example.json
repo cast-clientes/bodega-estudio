@@ -1,0 +1,352 @@
+[
+ {
+  "id": "00",
+  "cap": 0,
+  "vo": "s00",
+  "layout": "full",
+  "segs": [
+   {
+    "name": "hook",
+    "file": "tools/tutorial/clips/hook.mp4",
+    "from": 0,
+    "rate": 0.915
+   }
+  ]
+ },
+ {
+  "id": "01",
+  "cap": 1,
+  "vo": "s01",
+  "num": "PASO 1",
+  "title": "Descarga y registro",
+  "titleSize": 76,
+  "stores": {
+   "s": 0.45,
+   "e": 2.95
+  },
+  "segs": [
+   {
+    "clip": "registro",
+    "from": 0,
+    "dur": 3.0,
+    "rate": 0.33
+   },
+   {
+    "clip": "registro",
+    "from": 1.0,
+    "dur": 3.6,
+    "rate": 1.44
+   },
+   {
+    "clip": "registro",
+    "from": 6.2,
+    "dur": 2.2,
+    "rate": 0.06
+   },
+   {
+    "clip": "registro",
+    "from": 6.33,
+    "rate": 1.5
+   }
+  ],
+  "zooms": [
+   {
+    "t": 6.7,
+    "x": 0.5,
+    "y": 0.8,
+    "s": 1.18,
+    "d": 2.6
+   }
+  ]
+ },
+ {
+  "id": "02",
+  "cap": 2,
+  "vo": "s02",
+  "num": "PASO 2",
+  "title": "Inicio",
+  "titleSize": 140,
+  "segs": [
+   {
+    "clip": "inicio",
+    "from": 0,
+    "dur": 2.6,
+    "rate": 0.59
+   },
+   {
+    "clip": "inicio",
+    "from": 1.53,
+    "rate": 1.23
+   }
+  ]
+ },
+ {
+  "id": "03",
+  "cap": 3,
+  "vo": "s03",
+  "num": "PASO 3",
+  "title": "Programación",
+  "titleSize": 108,
+  "segs": [
+   {
+    "clip": "agenda",
+    "from": 0,
+    "dur": 3.3,
+    "rate": 0.376
+   },
+   {
+    "clip": "agenda",
+    "from": 1.24,
+    "dur": 1.3,
+    "rate": 1.42
+   },
+   {
+    "clip": "agenda",
+    "from": 3.09,
+    "dur": 2.5,
+    "rate": 1.08
+   },
+   {
+    "clip": "agenda",
+    "from": 5.8,
+    "dur": 4.0,
+    "rate": 1.91
+   },
+   {
+    "clip": "agenda",
+    "from": 13.44,
+    "dur": 4.0,
+    "rate": 0.45
+   },
+   {
+    "clip": "agenda",
+    "from": 15.24,
+    "rate": 1.08
+   }
+  ],
+  "zooms": [
+   {
+    "t": 10.5,
+    "x": 0.865,
+    "y": 0.5,
+    "s": 1.35,
+    "d": 1.6
+   },
+   {
+    "t": 17.0,
+    "x": 0.14,
+    "y": 0.47,
+    "s": 1.45,
+    "d": 1.3
+   }
+  ]
+ },
+ {
+  "id": "04",
+  "cap": 4,
+  "vo": "s04",
+  "num": "PASO 4",
+  "title": "Speakers",
+  "titleSize": 130,
+  "segs": [
+   {
+    "clip": "speakers",
+    "from": 0,
+    "dur": 1.6,
+    "rate": 1.68
+   },
+   {
+    "clip": "speakers",
+    "from": 2.68,
+    "dur": 3.0,
+    "rate": 0.8
+   },
+   {
+    "clip": "speakers",
+    "from": 8.3,
+    "rate": 1
+   }
+  ],
+  "zooms": [
+   {
+    "t": 4.9,
+    "x": 0.8,
+    "y": 0.27,
+    "s": 1.3,
+    "d": 1.0
+   },
+   {
+    "t": 6.9,
+    "x": 0.5,
+    "y": 0.5,
+    "s": 1.25,
+    "d": 1.4
+   }
+  ]
+ },
+ {
+  "id": "05",
+  "cap": 5,
+  "vo": "s05",
+  "num": "PASO 5",
+  "title": "Mapa 3D",
+  "titleSize": 140,
+  "segs": [
+   {
+    "clip": "mapa",
+    "from": 0,
+    "dur": 6.9,
+    "rate": 0.23
+   },
+   {
+    "clip": "mapa",
+    "from": 1.58,
+    "dur": 1.7,
+    "rate": 1.7
+   },
+   {
+    "clip": "mapa",
+    "from": 8.2,
+    "rate": 1.67
+   }
+  ],
+  "zooms": [
+   {
+    "t": 2.0,
+    "x": 0.5,
+    "y": 0.42,
+    "s": 1.2,
+    "d": 3.6
+   }
+  ]
+ },
+ {
+  "id": "06",
+  "cap": 6,
+  "vo": "s06",
+  "num": "PASO 6",
+  "title": "Stands",
+  "titleSize": 140,
+  "segs": [
+   {
+    "clip": "stands",
+    "from": 0,
+    "dur": 4.8,
+    "rate": 0.56
+   },
+   {
+    "clip": "stands",
+    "from": 2.7,
+    "rate": 0.75
+   }
+  ]
+ },
+ {
+  "id": "07",
+  "cap": 7,
+  "vo": "s07",
+  "num": "PASO 7",
+  "title": "Networking",
+  "titleSize": 120,
+  "segs": [
+   {
+    "clip": "creadores",
+    "from": 0,
+    "dur": 4.3,
+    "rate": 0.64
+   },
+   {
+    "clip": "creadores",
+    "from": 2.75,
+    "dur": 4.9,
+    "rate": 1.2
+   },
+   {
+    "clip": "ofrezco",
+    "from": 0,
+    "rate": 0.7
+   }
+  ],
+  "zooms": [
+   {
+    "t": 6.0,
+    "x": 0.5,
+    "y": 0.72,
+    "s": 1.2,
+    "d": 2.0
+   },
+   {
+    "t": 11.2,
+    "x": 0.5,
+    "y": 0.5,
+    "s": 1.22,
+    "d": 2.2
+   }
+  ]
+ },
+ {
+  "id": "08",
+  "cap": 8,
+  "vo": "s08",
+  "num": "EXTRA",
+  "title": "Y además",
+  "titleSize": 130,
+  "segs": [
+   {
+    "clip": "comparte",
+    "from": 0,
+    "dur": 5.0,
+    "rate": 0.6
+   },
+   {
+    "clip": "alianzas",
+    "from": 0,
+    "dur": 2.4,
+    "rate": 1
+   },
+   {
+    "clip": "academia",
+    "from": 0,
+    "rate": 1
+   }
+  ]
+ },
+ {
+  "id": "09",
+  "cap": 9,
+  "vo": "s09",
+  "num": "TIP",
+  "title": "Notificaciones",
+  "titleSize": 96,
+  "segs": [
+   {
+    "clip": "notificaciones",
+    "from": 0,
+    "rate": 0.9
+   }
+  ],
+  "zooms": [
+   {
+    "t": 2.6,
+    "x": 0.5,
+    "y": 0.6,
+    "s": 1.25,
+    "d": 2.6
+   }
+  ]
+ },
+ {
+  "id": "10",
+  "cap": 10,
+  "vo": "s10",
+  "layout": "full",
+  "noCaps": true,
+  "segs": [
+   {
+    "name": "outro",
+    "file": "tools/tutorial/clips/outro.mp4",
+    "from": 0
+   }
+  ]
+ }
+]
