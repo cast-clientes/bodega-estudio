@@ -3,7 +3,7 @@
   "ejecucion": "local",
   "vps": {
     "alias_ssh": "bodega-vps",
-    "ruta_repo": "/srv/bodega-estudio",
+    "ruta_repo": "/opt/bodega/estudio",
     "contenedor": "bodega-estudio"
   },
   "whisper": {

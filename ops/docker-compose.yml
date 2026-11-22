@@ -1,4 +1,4 @@
-# En el VPS de Bodega: cd /srv/bodega-estudio/ops && docker compose up -d --build
+# En el VPS de Bodega: cd /opt/bodega/estudio/ops && docker compose up -d --build
 # scripts/host.sh entra con `docker exec -w /estudio bodega-estudio ...`.
 services:
   bodega-estudio:

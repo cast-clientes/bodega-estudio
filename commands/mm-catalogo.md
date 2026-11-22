@@ -6,7 +6,7 @@ argument-hint: "[filtro: tutorial, producto, anotación…]"
 Muestra el catálogo de Bodega Estudio. Filtro pedido: $ARGUMENTS
 
 1. Localiza el estudio: la primera carpeta que exista entre `$BODEGA_ESTUDIO_HOME`, `~/estudio-motion` y
-   `/srv/bodega-estudio` (la que tiene `scripts/catalogo.mjs`). Si no hay ninguna, dilo y da el comando
+   `/opt/bodega/estudio` (la que tiene `scripts/catalogo.mjs`). Si no hay ninguna, dilo y da el comando
    para clonarla; no sigas.
 2. Lee `catalogo/plantillas.json` y `catalogo/presets.json` de esa carpeta. No los regeneres salvo que la persona lo
    pida o falten: en ese caso, `node scripts/catalogo.mjs`.

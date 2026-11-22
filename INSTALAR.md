@@ -58,8 +58,8 @@ En Claude Code: `/bodega-doctor`. Con todo en verde, la prueba de humo (`bash sc
 
 Si el computador es lento, lo pesado puede correr en el VPS de Bodega:
 
-1. En el VPS: `git clone https://github.com/cast-clientes/bodega-estudio.git /srv/bodega-estudio` y
-   `cd /srv/bodega-estudio/ops && docker compose up -d --build`.
+1. En el VPS: `git clone https://github.com/cast-clientes/bodega-estudio.git /opt/bodega/estudio` y
+   `cd /opt/bodega/estudio/ops && docker compose up -d --build`.
 2. En el computador, en `~/.ssh/config`:
    ```
    Host bodega-vps

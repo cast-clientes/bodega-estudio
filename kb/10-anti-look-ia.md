@@ -118,7 +118,7 @@ Las cuatro herramientas miran cosas distintas y ninguna reemplaza a otra. La dem
 | Corregir | quien construye | Los 5 peores momentos, cada uno con tiempo, causa y corrección | — |
 
 ```
-scripts/host.sh run 'cd /srv/bodega-estudio/studio && npx remotion render src/index.ts <Pieza>-<formato> out/<pieza>.mp4'
+scripts/host.sh run 'cd /opt/bodega/estudio/studio && npx remotion render src/index.ts <Pieza>-<formato> out/<pieza>.mp4'
 scripts/critica/medir-pieza.sh studio/out/<pieza>.mp4 --genre <género> --host vps
 # agente critico-motion sobre studio/out/critica/<pieza>/  →  critica.json
 # corregir los peores momentos, volver a renderizar y repetir hasta "pasa"

@@ -15,7 +15,7 @@ _leer() {
 export ESTUDIO_RAIZ
 export ESTUDIO_EJECUCION=${ESTUDIO_EJECUCION:-$(_leer ejecucion local)}
 export ESTUDIO_VPS_ALIAS=${ESTUDIO_VPS_ALIAS:-$(_leer vps.alias_ssh bodega-vps)}
-export ESTUDIO_VPS_RUTA=${ESTUDIO_VPS_RUTA:-$(_leer vps.ruta_repo /srv/bodega-estudio)}
+export ESTUDIO_VPS_RUTA=${ESTUDIO_VPS_RUTA:-$(_leer vps.ruta_repo /opt/bodega/estudio)}
 export ESTUDIO_VPS_CONTENEDOR=${ESTUDIO_VPS_CONTENEDOR:-$(_leer vps.contenedor bodega-estudio)}
 export WHISPER_MODELO=${WHISPER_MODELO:-$(_leer whisper.modelo medium)}
 export WHISPER_DISPOSITIVO=${WHISPER_DISPOSITIVO:-$(_leer whisper.dispositivo auto)}
