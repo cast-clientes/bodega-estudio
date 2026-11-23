@@ -63,7 +63,7 @@ Ver [INSTALAR.md](INSTALAR.md).
 | Fase | Entrega | Estado |
 |---|---|---|
 | F1 | Esqueleto, ejecución local/VPS, doctor, Docker | hecha |
-| F2 | Marca de Bodega en el studio | hecha (falta regenerar miniaturas del catálogo) |
+| F2 | Marca de Bodega en el studio | hecha (miniaturas del catálogo con la marca; faltan los videos de ejemplo) |
 | F3 | Entrenamiento con videos publicados, crudos, referentes y podcast | espera material |
 | F4 | `/editar-crudo` | pendiente |
 | F5 | `/podcast` | pendiente |
