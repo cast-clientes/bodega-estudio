@@ -20,6 +20,24 @@ sale de esos equipos.
 | `/podcast` | _Próximo (F5):_ corte largo y clips verticales del podcast |
 | `/video-producto` | _Próximo (F6):_ producto + descripción + referente → video |
 
+## Presets
+
+La tabla la genera `node scripts/catalogo.mjs`; el catálogo visual está en `catalogo/index.html`.
+
+<!-- catalogo:presets -->
+| Grupo | Presets |
+|---|---|
+| Tipografía | MaskTitle · CharCascade · WordRotator · MarkerHighlight · ScrambleResolve · StretchRepeater · VariableAxisType · TextOnPath · TextWarp · TextTunnel · MarqueeRows · BlurStack · TypeSandwich |
+| Datos | LineDraw · CountUp · MapTrace · BarRace · UnitGrid |
+| Retención y captions | LowerThird · KaraokeCaption · WordWindowCaption · PunchIn · SpeedLines · ImpactFrame · ChipCaption · Pill |
+| Forma, cámara y 3D | CameraRig · Parallax · DepthCards · LogoSting · BlenderLayer · ShapeMorph · GooeyMerge · IsoScene · CutoutObject |
+| Transiciones | SplitReveal · Whip · ZoomThrough · MaskWipe · NoiseBlocks · ClockWipe · LightLeak |
+| Texturas y estilos | GlitchHit · LottieLayer · Look · BoilLine · RisoLayer · BayerDither · PaperTear · SliceDisplace · GradientFlow |
+| Renders de servidor | DeviceOrbit · ClayRebote · Datamosh |
+| Interfaz y producto | Cursor · ScreenFrame · BentoGrid · CardMorph · CardCarousel · BeforeAfter · SplitStack |
+| Anotación | Trazo · Circulo · Recuadro · Flecha · Subrayado · Tachado · Callout · Nodo · AnilloPunteado · Llave · DatoCallout · PasoTracker · Lupa |
+<!-- /catalogo:presets -->
+
 ## Estructura
 
 ```
