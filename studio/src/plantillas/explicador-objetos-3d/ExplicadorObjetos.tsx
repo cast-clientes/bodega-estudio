@@ -69,15 +69,15 @@ type Variante = {
 const VARIANTES = {
   /** tiktok-7660733665353272583: lavanda/negro alternados, objetos 3D grises con DOF, pills, resaltador amarillo. */
   "lavanda-contraste": {
-    claro: "#F2F1FA",
-    oscuro: "#0B0B0B",
-    texto: "#0B0B0B",
-    textoOscuro: "#F2F1FA",
-    acento: "#FFEA00",
-    secundario: "#C8C8CC",
-    pillOscura: "#1E1E20",
+    claro: "#efe8f5",
+    oscuro: "#1d1d1b",
+    texto: "#1d1d1b",
+    textoOscuro: "#f4f9fc",
+    acento: "#b112e3",
+    secundario: "#c9ccd0",
+    pillOscura: "#2a2a28",
     pillClara: "#FFFFFF",
-    punto: "#F28C28",
+    punto: "#b112e3",
     fondo: "puntos",
     transicion: "barra",
     solape: 8,
@@ -91,19 +91,19 @@ const VARIANTES = {
     cierre: "timeline",
     vineta: 0.14,
     grano: 0.04,
-    tinte: "#C8C8CC",
+    tinte: "#c9ccd0",
   },
   /** tiktok-7560567761760505110: cálido con luz de ventana, objetos isométricos, acento naranja, follaje oclusor. */
   "calido-ventana": {
-    claro: "#E8D3BC",
-    oscuro: "#3A2A20",
-    texto: "#2A2420",
-    textoOscuro: "#F2E8DF",
-    acento: "#F28C28",
-    secundario: "#B8A390",
-    pillOscura: "#2A2420",
+    claro: "#e4d3ee",
+    oscuro: "#140b18",
+    texto: "#1d1d1b",
+    textoOscuro: "#f4f9fc",
+    acento: "#b112e3",
+    secundario: "#a6a8ab",
+    pillOscura: "#1d1d1b",
     pillClara: "#FFFFFF",
-    punto: "#F28C28",
+    punto: "#b112e3",
     fondo: "ventana",
     transicion: "follaje",
     solape: 0,
@@ -117,7 +117,7 @@ const VARIANTES = {
     cierre: "ruta",
     vineta: 0.3,
     grano: 0.035,
-    tinte: "#D9B48F",
+    tinte: "#7757bd",
   },
 } satisfies Record<string, Variante>;
 
@@ -256,7 +256,7 @@ const FondoVentana: React.FC<{ p: Pal; oscuro: boolean }> = ({ p, oscuro }) => {
   );
   return (
     <AbsoluteFill style={{ backgroundColor: base }}>
-      <AbsoluteFill style={{ background: oscuro ? "linear-gradient(170deg, #4A3628 0%, #2E2119 90%)" : "linear-gradient(170deg, #F2E8DF 0%, #E2C6A6 55%, #D9B48F 100%)" }} />
+      <AbsoluteFill style={{ background: oscuro ? "linear-gradient(170deg, #2b1636 0%, #140b18 90%)" : "linear-gradient(170deg, #f4f9fc 0%, #e4d3ee 55%, #d9cde3 100%)" }} />
       <svg width={W} height={H} style={{ position: "absolute", inset: 0, filter: `blur(${14 * u}px)` }}>
         {panel(0.3 * W, 0.08 * H)}
         {panel(0.54 * W, 0.105 * H)}
@@ -324,7 +324,7 @@ const Objeto: React.FC<{ media: string; p: Pal; oscuro: boolean; at: number; out
         rotacionInicial={o.rotIni}
         escalaInicial={o.escIni}
         resorte={o.resorte}
-        sombra={{ angulo: 80, largo: 34, opacidad: oscuro ? 0.5 : 0.22, color: oscuro ? "#020202" : p.fondo === "ventana" ? "#7A4A22" : "#4A4A55" }}
+        sombra={{ angulo: 80, largo: 34, opacidad: oscuro ? 0.5 : 0.22, color: oscuro ? "#020202" : p.fondo === "ventana" ? "#3a1d47" : "#4A4A55" }}
         deriva={9}
         seed={seed}
       >
@@ -376,7 +376,7 @@ const Nota: React.FC<{ texto: string; p: Pal; delay: number; color: string }> = 
                   }}
                 />
               ) : null}
-              <span style={{ position: "relative" }}>{limpia}</span>
+              <span style={{ position: "relative", color: marcada ? marca.colores.texto : undefined }}>{limpia}</span>
             </span>
             {k < ws.length - 1 ? " " : ""}
           </span>
@@ -526,7 +526,7 @@ const BeatCifra: React.FC<BeatProps> = ({ b, p, dur, i }) => {
             letterSpacing: "-0.05em",
             color: p.acento,
             fontVariantNumeric: "tabular-nums",
-            textShadow: p.cifraSombra ? `${4 * u}px ${8 * u}px ${18 * u}px rgba(122,74,34,0.28)` : undefined,
+            textShadow: p.cifraSombra ? `${4 * u}px ${8 * u}px ${18 * u}px rgba(20,11,24,0.28)` : undefined,
             opacity: Math.min(1, sube / 0.6),
             transform: `translateY(${(1 - sube) * 44 * u}px)`,
           }}
@@ -614,12 +614,12 @@ const Follaje: React.FC = () => {
   const { u, ancho: W, alto: H } = useEscala();
   const cruza = tween(frame, 0, 24, "move");
   const hojas = [
-    { x: 0.1, y: 0.2, rx: 0.34, ry: 0.22, c: "#7A4A22" },
-    { x: 0.3, y: 0.55, rx: 0.42, ry: 0.3, c: "#8E5A2C" },
-    { x: 0.05, y: 0.82, rx: 0.36, ry: 0.24, c: "#6B3F1C" },
-    { x: 0.45, y: 0.1, rx: 0.3, ry: 0.2, c: "#9A6233" },
-    { x: 0.5, y: 0.9, rx: 0.32, ry: 0.22, c: "#7A4A22" },
-    { x: 0.62, y: 0.42, rx: 0.3, ry: 0.36, c: "#6B3F1C" },
+    { x: 0.1, y: 0.2, rx: 0.34, ry: 0.22, c: "#2b1636" },
+    { x: 0.3, y: 0.55, rx: 0.42, ry: 0.3, c: "#3a1d47" },
+    { x: 0.05, y: 0.82, rx: 0.36, ry: 0.24, c: "#24142b" },
+    { x: 0.45, y: 0.1, rx: 0.3, ry: 0.2, c: "#4a2a5c" },
+    { x: 0.5, y: 0.9, rx: 0.32, ry: 0.22, c: "#2b1636" },
+    { x: 0.62, y: 0.42, rx: 0.3, ry: 0.36, c: "#24142b" },
   ];
   return (
     <AbsoluteFill style={{ transform: `translateX(${mix(cruza, 1.15, -1.25) * W}px)`, filter: `blur(${26 * u}px)` }}>

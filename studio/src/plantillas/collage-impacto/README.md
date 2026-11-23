@@ -17,8 +17,8 @@ recortes y fotos son props.
 
 | Variante | Video | Paleta | Ritmo y tratamiento |
 | --- | --- | --- | --- |
-| `crema-rojo` | tiktok-7600179656922385685 | `#EDE9E4` / `#0A0A0A` / `#E10613` | idea en condensada roja que llena el ancho, conectores cada 9 f, bloque rojo detrás del recorte B/N, rejilla parcial, cortes secos con dips a negro de 4 f, cierre que funde a negro en 1 s |
-| `papel-tinta` | tiktok-7684823088906636562 | `#FBFAF8` / `#0A0A0A` / `#D1202C`, sepia `#1E1712` | papel técnico con rejilla y marcas de registro, conectores diminutos cada 6 f, sombra larga abajo-derecha, círculo punteado, empuje horizontal con blur en 8 f, flash rojo de 3 f al golpe, cierre con disco que crece y puntos que se disuelven |
+| `crema-rojo` | tiktok-7600179656922385685 | `#eceff1` / `#1d1d1b` / `#b112e3` | idea en condensada violeta que llena el ancho, conectores cada 9 f, bloque violeta detrás del recorte B/N, rejilla parcial, cortes secos con dips a negro de 4 f, cierre que funde a negro en 1 s |
+| `papel-tinta` | tiktok-7684823088906636562 | `#fafbfc` / `#1d1d1b` / `#b112e3`, escenas oscuras `#140b18` | papel técnico con rejilla y marcas de registro, conectores diminutos cada 6 f, sombra larga abajo-derecha, círculo punteado, empuje horizontal con blur en 8 f, flash violeta de 3 f al golpe, cierre con disco que crece y puntos que se disuelven |
 | `gris-objeto` | C-yZlQXN3rQ | `#8C8C88` / `#111111` / `#0A0A0A` | monocromo con viñeta fuerte y grano, grotesca 400 + clave 700 (2,5×) que llega fantasma y se solidifica, tarjeta octogonal con trama que se parte y revela el objeto, blur dissolve de 6 f, cierre cenital que se aleja y dibuja el campo |
 
 ## Props
@@ -55,3 +55,8 @@ recortes y fotos son props.
 ```bash
 npx remotion render src/index.ts Plantilla-CollageImpacto-vertical out/collage.mp4 --props=props.json
 ```
+
+## Paleta
+
+Todas las variantes usan la marca de Bodega (`marca.json`). Los nombres de variante conservan el del video de origen
+(p. ej. `crema-rojo`, `acento-azul`), pero los colores ya no son los del origen.

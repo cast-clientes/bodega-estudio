@@ -10,7 +10,7 @@ Familia `antes-despues` de `referentes/lote-2026-11-08.md`. Recetas en `referent
 
 | Variante | Video | Qué aporta |
 | --- | --- | --- |
-| `tarjetas-perspectiva` | MoVlt-ptxIk | ANTES chica (rotY +14°) y DESPUÉS 1,5× (rotY −12°), rótulos condensados, palabra a palabra, resalte rojo, elipse a mano, cortina de 6 f, rasgado posterizado a 2 f |
+| `tarjetas-perspectiva` | MoVlt-ptxIk | ANTES chica (rotY +14°) y DESPUÉS 1,5× (rotY −12°), rótulos condensados, palabra a palabra, resalte violeta, elipse a mano, cortina de 6 f, rasgado posterizado a 2 f |
 | `escenario-timeline` | tiktok-7519674033076571397 | original + edición final con bisel + timeline con cabezal, fondo durazno, frase con blur horizontal y palabra en itálica de acento, cifra que cuenta, barrido de 8 f |
 
 No se copió: footage, voz, textos, precios y logos de los creadores, los siete estilos juntos (los defaults usan
@@ -56,3 +56,8 @@ Fuentes extra cargadas en el archivo: Anton y Playfair Display itálica (Google 
 ```
 
 `npx remotion render src/index.ts Plantilla-AntesDespues-vertical out/antes-despues.mp4 --props=props.json` (en el VPS de Bodega o en este equipo).
+
+## Paleta
+
+Todas las variantes usan la marca de Bodega (`marca.json`). Los nombres de variante conservan el del video de origen
+(p. ej. `crema-rojo`, `acento-azul`), pero los colores ya no son los del origen.

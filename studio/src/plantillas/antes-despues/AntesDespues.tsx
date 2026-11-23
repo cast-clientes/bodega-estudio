@@ -69,39 +69,39 @@ const V: Record<NombreVariante, Variante> = {
     fuente: "MoVlt-ptxIk",
     layout: "tarjetas",
     modo: "palabra",
-    fondo: "#EFEFEC",
-    fondo2: "#E6E6E2",
-    texto: "#121212",
-    suave: "#6B6B66",
-    acento: "#D81F26",
-    tarjeta: "#F7F7F4",
-    azul: "#12188F",
-    crema: "#ECEAD3",
-    reticula: "#0E0F0F",
-    periodico: "#C9C7C0",
-    papel: ["#B7C6C2", "#98AEA9", "#7E9A95", "#647F7A"],
+    fondo: "#eceff1",
+    fondo2: "#e1e5e8",
+    texto: "#1d1d1b",
+    suave: "#5f6164",
+    acento: "#b112e3",
+    tarjeta: "#f7f9fa",
+    azul: "#7757bd",
+    crema: "#e4d3ee",
+    reticula: "#1d1d1b",
+    periodico: "#c9ccd0",
+    papel: ["#d9cde3", "#b9a3c7", "#9a7fb0", "#7757bd"],
     grano: 0.03,
     vineta: 0.18,
-    tinte: "#D8D6CF",
+    tinte: "#c9ccd0",
   },
   "escenario-timeline": {
     fuente: "tiktok-7519674033076571397",
     layout: "escenario",
     modo: "frase",
-    fondo: "#F7E3D3",
-    fondo2: "#FBF4EE",
-    texto: "#1B1B1D",
-    suave: "#7A6A5E",
-    acento: "#FFC21A",
-    tarjeta: "#D9B7A0",
-    azul: "#1C2A8C",
-    crema: "#F2E6D8",
-    reticula: "#141416",
-    periodico: "#CFC8BE",
-    papel: ["#D9C2AE", "#C8A98F", "#B38F74", "#8E6E57"],
+    fondo: "#e9e4ee",
+    fondo2: "#f4f9fc",
+    texto: "#1d1d1b",
+    suave: "#5f6164",
+    acento: "#c03bfb",
+    tarjeta: "#d9cde3",
+    azul: "#7757bd",
+    crema: "#efe8f5",
+    reticula: "#140b18",
+    periodico: "#cfd2d6",
+    papel: ["#e4d3ee", "#c9b3da", "#a98bc2", "#7757bd"],
     grano: 0.035,
     vineta: 0.16,
-    tinte: "#F0D6C0",
+    tinte: "#e4d3ee",
   },
 };
 
@@ -518,7 +518,7 @@ const Fondo: React.FC<CtxEstado> = (c) => {
       return (
         <AbsoluteFill style={{ background: v.azul }}>
           <div style={{ position: "absolute", left: w * 0.06 * u, bottom: h * 0.06 * u, width: w * 0.3 * u, height: w * 0.3 * u, background: v.acento, transform: `scale(${0.6 + 0.4 * a})`, opacity: Math.min(1, a * 2) }} />
-          <div style={{ position: "absolute", right: w * 0.08 * u, top: h * 0.06 * u, width: w * 0.18 * u, height: w * 0.22 * u, background: "#E8742A", transform: `scale(${0.6 + 0.4 * b})`, opacity: Math.min(1, b * 2) }} />
+          <div style={{ position: "absolute", right: w * 0.08 * u, top: h * 0.06 * u, width: w * 0.18 * u, height: w * 0.22 * u, background: "#b112e3", transform: `scale(${0.6 + 0.4 * b})`, opacity: Math.min(1, b * 2) }} />
         </AbsoluteFill>
       );
     }
@@ -560,7 +560,7 @@ const Fondo: React.FC<CtxEstado> = (c) => {
               width: w * 0.3 * u,
               height: w * 0.26 * u,
               borderRadius: 10 * u,
-              background: "#B8916B",
+              background: "#9a7fb0",
               filter: `blur(${5 * u}px)`,
               transform: `rotate(${mix(cae, -24, 8)}deg)`,
               opacity: 0.85,
@@ -659,7 +659,7 @@ const PanelEstado: React.FC<CtxEstado & { salida: Estado["entrada"] | null; prim
   if (!piezaClip) return contenido;
   return (
     <AbsoluteFill style={{ transform: `translateY(${dy * u}px) rotate(${rot}deg)`, transformOrigin: "0% 0%", filter: `drop-shadow(0 ${10 * u}px ${14 * u}px rgba(20,14,6,0.35))` }}>
-      <AbsoluteFill style={{ clipPath: fibraClip, background: "#F2EEE4" }} />
+      <AbsoluteFill style={{ clipPath: fibraClip, background: "#f4f9fc" }} />
       <AbsoluteFill style={{ clipPath: piezaClip }}>{contenido}</AbsoluteFill>
     </AbsoluteFill>
   );
@@ -702,7 +702,7 @@ const Rotulo: React.FC<{ texto: string; x: number; y: number; size: number; colo
 /** Pistas de muestra del timeline con cabezal a velocidad constante (como en un editor real). */
 const Pistas: React.FC<{ u: number; acento: string; total: number }> = ({ u, acento, total }) => {
   const f = useCurrentFrame();
-  const colores = ["#4F7CAC", "#C9A227", "#7FA36B", "#B56A5B"];
+  const colores = ["#7757bd", "#b112e3", "#c03bfb", "#a6a8ab"];
   const cabezal = Math.min(1, f / Math.max(1, total)); // el cabezal de un editor avanza lineal: es lo que se imita
   return (
     <AbsoluteFill style={{ padding: `${70 * u}px ${24 * u}px ${20 * u}px ${110 * u}px`, boxSizing: "border-box" }}>

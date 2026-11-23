@@ -15,9 +15,9 @@ objetos y fotos son props.
 | Variante | Video | Paleta | Ritmo y tratamiento |
 | --- | --- | --- | --- |
 | `gris-script` | tiktok-7581551601349954824 | `#E6E6E6` / `#111111` | apoyo en serif itálica cada 4 f, objeto que entra desde la izquierda (30 f), círculo punteado, barra negra que sube como suelo en los beats impares, scroll vertical de 30 % del alto en 19 f (move), cierre en tarjeta `#BDBDBD` |
-| `acento-azul` | tiktok-7622319703679110421 | `#E6E6E6` / `#111111` / `#1E8CFF` | acento único azul, objeto que sube y gira 8° (15 f), banda vertical de acento detrás, tarjeta de acento pleno de 4 f en cada cambio |
-| `noche-amarilla` | tiktok-7671829994292776200 | `#0E0C0A` / `#F0F0F0` / `#FFD21F` | rejilla de 1 px, curva guía que se dibuja, grotesca chica + serif grande amarilla plana (sin glow), objetos que entran girados con desenfoque, cortes secos |
-| `crema-marco` | tiktok-7545813836503289144 | `#F3EEEC` / `#1B1717` / `#8E7E80` | columna centrada, sans mauve + serif oscura, barrido de arco y marco oscuro, círculos punteados, destello en los cambios y zoom-through al recorte si el último beat es `objeto` |
+| `acento-azul` | tiktok-7622319703679110421 | `#eceff1` / `#1d1d1b` / `#b112e3` | acento único violeta, objeto que sube y gira 8° (15 f), banda vertical de acento detrás, tarjeta de acento pleno de 4 f en cada cambio |
+| `noche-amarilla` | tiktok-7671829994292776200 | `#1d1d1b` / `#f4f9fc` / `#c03bfb` | rejilla de 1 px, curva guía que se dibuja, grotesca chica + serif grande violeta plana (sin glow), objetos que entran girados con desenfoque, cortes secos |
+| `crema-marco` | tiktok-7545813836503289144 | `#f4f9fc` / `#1d1d1b` / `#5f6164` | columna centrada, sans gris + serif oscura, barrido de arco y marco oscuro, círculos punteados, destello en los cambios y zoom-through al recorte si el último beat es `objeto` |
 
 ## Props
 
@@ -54,3 +54,8 @@ objetos y fotos son props.
 ```bash
 npx remotion render src/index.ts Plantilla-EditorialRecorte-vertical out/editorial.mp4 --props=props.json
 ```
+
+## Paleta
+
+Todas las variantes usan la marca de Bodega (`marca.json`). Los nombres de variante conservan el del video de origen
+(p. ej. `crema-rojo`, `acento-azul`), pero los colores ya no son los del origen.

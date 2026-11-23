@@ -14,8 +14,8 @@ cifras y objetos son props.
 
 | Variante | Video | Paleta | Ritmo y tratamiento |
 | --- | --- | --- | --- |
-| `lavanda-contraste` | tiktok-7660733665353272583 | `#F2F1FA` / `#0B0B0B` / resaltador `#FFEA00` / punto `#F28C28` | escenas claras y oscuras alternadas: al cambiar de valor la escena sube como barra en 6 f, si no cambia el contenido entra con blur; disco oscuro con aro punteado detrás del objeto; puntos grises con profundidad y arcos finos; pills cada 0,9 s; cierre con bloques de línea de tiempo y punto naranja que los recorre |
-| `calido-ventana` | tiktok-7560567761760505110 | `#F2E8DF→#D9B48F` / `#2A2420` / `#F28C28` | luz de ventana proyectada fija, banda diagonal de acento detrás del objeto, texto chico palabra a palabra, follaje desenfocado que cruza y tapa cada cambio (24 f) mientras la escena cae por abajo, contador con sombra cálida, cierre con ruta que se dibuja hasta un pin con etiqueta |
+| `lavanda-contraste` | tiktok-7660733665353272583 | `#efe8f5` / `#1d1d1b` / resaltador `#b112e3` / punto `#b112e3` | escenas claras y oscuras alternadas: al cambiar de valor la escena sube como barra en 6 f, si no cambia el contenido entra con blur; disco oscuro con aro punteado detrás del objeto; puntos grises con profundidad y arcos finos; pills cada 0,9 s; cierre con bloques de línea de tiempo y punto violeta que los recorre |
+| `calido-ventana` | tiktok-7560567761760505110 | `#f4f9fc→#d9cde3` / `#1d1d1b` / `#b112e3` | luz de ventana proyectada fija, banda diagonal de acento detrás del objeto, texto chico palabra a palabra, follaje desenfocado que cruza y tapa cada cambio (24 f) mientras la escena cae por abajo, contador con sombra suave, cierre con ruta que se dibuja hasta un pin con etiqueta |
 
 ## Props
 
@@ -52,3 +52,8 @@ cifras y objetos son props.
 ```bash
 npx remotion render src/index.ts Plantilla-ExplicadorObjetos-vertical out/explicador.mp4 --props=props.json
 ```
+
+## Paleta
+
+Todas las variantes usan la marca de Bodega (`marca.json`). Los nombres de variante conservan el del video de origen
+(p. ej. `crema-rojo`, `acento-azul`), pero los colores ya no son los del origen.
