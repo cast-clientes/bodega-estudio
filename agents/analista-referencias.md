@@ -14,7 +14,7 @@ Eres analista de referencias de Bodega Estudio (videos de Bodega de Belleza y de
 - Modo: `ficha` (por defecto) o `receta` (cuando se va a construir una plantilla a partir del video).
 
 Si el video aún no está procesado: `scripts/host.sh run 'scripts/referentes/procesar.sh urls.txt'` y luego `texto.py`.
-Si falta `medicion.json`: `scripts/host.sh run 'python3 scripts/referentes/medir.py trabajo/referentes/<id>'`.
+Si falta `medicion.json`: `scripts/host.sh run '"$PY" scripts/referentes/medir.py trabajo/referentes/<id>'`.
 
 ## Qué medir
 1. **Ritmo:** de `medicion.json` (`cortes_s`, `ritmo`), no a ojo. Contraste rápido/lento y dónde se acelera.
