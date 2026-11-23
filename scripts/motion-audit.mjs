@@ -21,6 +21,7 @@ import { createRequire } from "node:module";
 import { empaquetar } from "./lib/empaquetar.mjs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { availableParallelism } from "node:os";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const studio = join(root, "studio");
@@ -67,7 +68,7 @@ for (const comp of targets) {
     onBrowserLog: (log) => {
       if (log.text.startsWith("MOTION_AUDIT ")) events.push(JSON.parse(log.text.slice(13)));
     },
-    concurrency: 4,
+    concurrency: Math.min(4, availableParallelism()),
     logLevel: "error",
   });
   const fps = comp.fps;

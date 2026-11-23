@@ -23,6 +23,7 @@ import { fileURLToPath } from "node:url";
 import { empaquetar } from "./lib/empaquetar.mjs";
 import { sheet } from "./lib/hoja.mjs";
 import { validar } from "./lib/validar.mjs";
+import { availableParallelism } from "node:os";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const studio = join(root, "studio");
@@ -115,7 +116,7 @@ if (argv.includes("--render")) {
   const salida = join(studio, "out", `${nombre}.mp4`);
   const r = spawnSync(
     "npx",
-    ["remotion", "render", "src/index.ts", compId, salida, `--props=${propsGuardadas}`, "--log=error", "--timeout=180000", "--concurrency=4"],
+    ["remotion", "render", "src/index.ts", compId, salida, `--props=${propsGuardadas}`, "--log=error", "--timeout=180000", `--concurrency=${Math.min(4, availableParallelism())}`],
     { cwd: studio, stdio: "inherit", shell: process.platform === "win32" },
   );
   if (r.status !== 0 || !existsSync(salida)) {

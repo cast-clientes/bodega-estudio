@@ -19,6 +19,7 @@ import { createRequire } from "node:module";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { empaquetar } from "./lib/empaquetar.mjs";
+import { availableParallelism } from "node:os";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const studio = join(root, "studio");
@@ -379,7 +380,7 @@ if (conVideos) {
         scale: 1 / 3,
         muted: true,
         pixelFormat: "yuv420p",
-        concurrency: 4,
+        concurrency: Math.min(4, availableParallelism()),
         timeoutInMilliseconds: 180000,
         logLevel: "error",
       });
