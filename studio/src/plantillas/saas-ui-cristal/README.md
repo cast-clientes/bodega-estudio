@@ -9,11 +9,11 @@ Familia `saas-ui-cristal` de `referentes/lote-2026-11-08.md`. Recetas en `refere
 
 | Variante | Video | Qué aporta |
 | --- | --- | --- |
-| `noche-cristal` | lpFv-bB-RuM | azul noche, empuje profundo, contador en pill que muta a palabra clave, tarjetas de cristal (sin glow) |
+| `noche-cristal` | lpFv-bB-RuM | negro violeta de la marca, empuje profundo, contador en pill que muta a palabra clave, tarjetas de cristal (sin glow) |
 | `bento-inclinado` | tiktok-7521798862521060630 | gris claro con viñeta, widgets claros/oscuros, bento sobre plano inclinado, paneo lateral |
 | `morph-claro` | tiktok-7613879612723957012 | fondo perla, tarjeta que muta de proporción con blur direccional, nodos, barrido rápido (10 f) |
-| `pasos-carbon` | tiktok-7698861538307788033 | carbón cálido + coral, barra de pasos con número fantasma, subida con blur (16 f) |
-| `hoja-cursor` | DryieyoUmLc | hoja clara sobre crema, tarjetas de papel, la idea se aleja (zoom-out) y el cursor guía |
+| `pasos-carbon` | tiktok-7698861538307788033 | negro de la marca + violeta, barra de pasos con número fantasma, subida con blur (16 f) |
+| `hoja-cursor` | DryieyoUmLc | hoja blanca sobre escritorio gris claro, tarjetas de papel, la idea se aleja (zoom-out) y el cursor guía |
 
 No se copió: glow, bloom y degradado cian→morado, cristal en todo, cuatro tarjetas idénticas, typewriter, gradiente
 violeta, emoji, ni marcas, copy, cifras, voz o música de los creadores.

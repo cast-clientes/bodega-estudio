@@ -31,6 +31,9 @@ import { definir, esVideo, resolverMedia, zColores, zMedia } from "../base";
  * - DryieyoUmLc → `hoja-cursor`: hoja clara sobre escritorio crema que se aleja (glide), cursor con arco que
  *   guía hasta la captura y el CTA.
  *
+ * Paleta: las cinco variantes usan la marca de Bodega (marca.colores) y conservan lo que las distingue
+ * (oscura o clara, cristal/sólido/papel). Solo alerta y aviso quedan como colores de estado de interfaz.
+ *
  * Qué se tomó: la continuidad (empuje + blur entre ideas), el orden "gancho → estado → prueba → producto
  * funcionando → acciones → marca", los tiempos medidos de cada recurso y la jerarquía de una palabra por golpe.
  * Qué NO se copió (kb/10): glow neón, bloom y degradado cian→morado (AI-20/23); cristal en todo (AI-22: el
@@ -71,14 +74,14 @@ type Variante = {
 const V: Record<NombreVariante, Variante> = {
   "noche-cristal": {
     fuente: "lpFv-bB-RuM",
-    fondoIni: "#02051A",
-    fondoFin: "#1A3270",
-    sup: "#8FA8E0",
-    sup2: "#0E1A45",
-    texto: "#EEF2FA",
-    suave: "#8D9AC0",
-    acento: "#3D7BFF",
-    sobreAcento: "#F3F6FF",
+    fondoIni: marca.colores.sombraCalida,
+    fondoFin: "#2b1636",
+    sup: marca.colores.acentoProfundo,
+    sup2: marca.colores.superficie,
+    texto: marca.colores.texto,
+    suave: marca.colores.suave,
+    acento: marca.colores.acento,
+    sobreAcento: marca.colores.texto,
     alerta: "#E5484D",
     aviso: "#F5C542",
     trat: "cristal",
@@ -88,20 +91,20 @@ const V: Record<NombreVariante, Variante> = {
     pasos: false,
     grano: 0.06,
     vineta: 0.45,
-    tinte: "#0F1B52",
+    tinte: marca.colores.sombraCalida,
     radio: 28,
     pesoTitulo: 500,
   },
   "bento-inclinado": {
     fuente: "tiktok-7521798862521060630",
-    fondoIni: "#D9D9D6",
-    fondoFin: "#CBCBC7",
-    sup: "#F4F4F2",
-    sup2: "#161616",
-    texto: "#151515",
-    suave: "#6F6F6B",
-    acento: "#B6F000",
-    sobreAcento: "#151515",
+    fondoIni: "#e9edf0",
+    fondoFin: "#dde1e4",
+    sup: marca.colores.texto,
+    sup2: marca.colores.fondo,
+    texto: marca.colores.fondo,
+    suave: "#5f6164",
+    acento: marca.colores.acento,
+    sobreAcento: marca.colores.texto,
     alerta: "#E8461E",
     aviso: "#19C93B",
     trat: "solido",
@@ -111,22 +114,22 @@ const V: Record<NombreVariante, Variante> = {
     pasos: false,
     grano: 0.03,
     vineta: 0.45,
-    tinte: "#8C8C8C",
+    tinte: marca.colores.suave,
     radio: 38,
     pesoTitulo: 600,
   },
   "morph-claro": {
     fuente: "tiktok-7613879612723957012",
-    fondoIni: "#F0F0F2",
-    fondoFin: "#E4E5E8",
-    sup: "#FAFAF7",
-    sup2: "#2F4A1F",
-    texto: "#1B2016",
-    suave: "#8B8F88",
-    acento: "#3F6212",
-    sobreAcento: "#F4F7EE",
+    fondoIni: marca.colores.texto,
+    fondoFin: "#e6eaed",
+    sup: "#ffffff",
+    sup2: marca.colores.acentoProfundo,
+    texto: marca.colores.fondo,
+    suave: "#5f6164",
+    acento: marca.colores.acento,
+    sobreAcento: marca.colores.texto,
     alerta: "#C2412D",
-    aviso: "#B9B9BE",
+    aviso: marca.colores.suave,
     trat: "solido",
     trans: "barrido",
     ov: 10,
@@ -134,21 +137,21 @@ const V: Record<NombreVariante, Variante> = {
     pasos: false,
     grano: 0.025,
     vineta: 0.15,
-    tinte: "#B9B9BE",
+    tinte: marca.colores.suave,
     radio: 30,
     pesoTitulo: 700,
   },
   "pasos-carbon": {
     fuente: "tiktok-7698861538307788033",
-    fondoIni: "#1C1A19",
-    fondoFin: "#221F1D",
-    sup: "#2A2624",
-    sup2: "#34302C",
-    texto: "#F4F1EA",
-    suave: "#9C948B",
-    acento: "#DD6B4D",
-    sobreAcento: "#1C1A19",
-    alerta: "#DD6B4D",
+    fondoIni: marca.colores.fondo,
+    fondoFin: "#232321",
+    sup: marca.colores.superficie,
+    sup2: marca.colores.linea,
+    texto: marca.colores.texto,
+    suave: marca.colores.suave,
+    acento: marca.colores.acento,
+    sobreAcento: marca.colores.texto,
+    alerta: marca.colores.acento,
     aviso: "#E9B44C",
     trat: "solido",
     trans: "subida",
@@ -157,22 +160,22 @@ const V: Record<NombreVariante, Variante> = {
     pasos: true,
     grano: 0.05,
     vineta: 0.35,
-    tinte: "#1C1A19",
+    tinte: marca.colores.fondo,
     radio: 16,
     pesoTitulo: 700,
   },
   "hoja-cursor": {
     fuente: "DryieyoUmLc",
-    fondoIni: "#F7F4DD",
-    fondoFin: "#EEEACD",
-    sup: "#FCFBF5",
-    sup2: "#C5CEB1",
-    texto: "#141612",
-    suave: "#6F7464",
-    acento: "#073F24",
-    sobreAcento: "#F7F4DD",
-    alerta: "#B4B6A1",
-    aviso: "#C5CEB1",
+    fondoIni: "#eceff1",
+    fondoFin: "#e1e5e8",
+    sup: "#ffffff",
+    sup2: "#e4d3ee",
+    texto: marca.colores.fondo,
+    suave: "#5f6164",
+    acento: marca.colores.acento,
+    sobreAcento: marca.colores.texto,
+    alerta: marca.colores.suave,
+    aviso: "#e4d3ee",
     trat: "papel",
     trans: "alejar",
     ov: 15,
@@ -180,7 +183,7 @@ const V: Record<NombreVariante, Variante> = {
     pasos: false,
     grano: 0.04,
     vineta: 0.15,
-    tinte: "#E8E2B8",
+    tinte: "#e1e5e8",
     radio: 22,
     pesoTitulo: 700,
   },
@@ -352,7 +355,7 @@ const superficie = (v: Variante, u: number, alterna = false): React.CSSPropertie
   };
 };
 
-const textoSobre = (v: Variante, alterna: boolean) => (alterna && v.trat !== "papel" ? (v.sup2 === "#161616" ? "#F4F4F2" : v.sobreAcento) : v.texto);
+const textoSobre = (v: Variante, alterna: boolean) => (alterna && v.trat !== "papel" ? (v.sup2 === marca.colores.fondo ? marca.colores.texto : v.sobreAcento) : v.texto);
 
 const Media: React.FC<{ src: string }> = ({ src }) => {
   const url = resolverMedia(src);
@@ -778,8 +781,8 @@ const Bento: React.FC<Ctx> = ({ e, v, L, geo, u }) => {
   });
   const filas = Math.max(1, ...celdas.map((c) => c.fila + (c.h ?? 1)));
   const alto = Math.min(geo.yBot - geo.yMain - 20, filas * 300);
-  const claro = { fondo: v.trat === "cristal" ? "#DCE5F7" : v.sup, texto: v.trat === "cristal" ? "#0E1A45" : v.texto, suave: v.suave };
-  const oscuro = { fondo: v.sup2, texto: v.trat === "papel" ? v.texto : v.sup2 === "#161616" ? "#F4F4F2" : v.sobreAcento, suave: v.suave };
+  const claro = { fondo: v.trat === "cristal" ? "#ece3f2" : v.sup, texto: v.trat === "cristal" ? marca.colores.sombraCalida : v.texto, suave: v.suave };
+  const oscuro = { fondo: v.sup2, texto: v.trat === "papel" ? v.texto : v.sup2 === marca.colores.fondo ? marca.colores.texto : v.sobreAcento, suave: v.suave };
   return (
     <AbsoluteFill>
       <Rotulo texto={e.titulo} v={v} geo={geo} u={u} />
@@ -802,7 +805,7 @@ const Bento: React.FC<Ctx> = ({ e, v, L, geo, u }) => {
             acento: { fondo: v.acento, texto: v.sobreAcento, suave: `${v.sobreAcento}AA` },
             claro,
             oscuro,
-            superficie: { fondo: v.trat === "cristal" ? "#16245A" : v.sup, texto: v.trat === "cristal" ? v.texto : v.texto, suave: v.suave },
+            superficie: { fondo: v.trat === "cristal" ? "#2b1636" : v.sup, texto: v.trat === "cristal" ? v.texto : v.texto, suave: v.suave },
           }}
         />
       </div>
@@ -887,9 +890,9 @@ const Morph: React.FC<Ctx> = ({ e, v, L, geo, u }) => {
 const InterfazMuestra: React.FC<{ v: Variante; ancho: number; alto: number; u: number }> = ({ v, ancho, alto, u }) => {
   const f = useCurrentFrame();
   const oscura = v.trat === "cristal" || v.pasos;
-  const fondo = oscura ? "#121726" : "#F7F7F4";
+  const fondo = oscura ? marca.colores.fondo : "#F7F7F4";
   const linea = oscura ? "#FFFFFF1A" : "#1414141A";
-  const tinta = oscura ? "#E8ECF5" : "#1A1A18";
+  const tinta = oscura ? marca.colores.texto : marca.colores.fondo;
   const t = [12, 17, 21, 26, 29];
   return (
     <div style={{ position: "absolute", inset: 0, background: fondo, display: "flex" }}>
@@ -974,7 +977,7 @@ const Captura: React.FC<Ctx> = ({ e, v, L, geo, u, marcaNombre }) => {
           delay={2}
           zonas={[{ x: ancho * 0.24, y: alto * 0.16, w: ancho * 0.7, h: alto * 0.42, at: t.zoom, anotacion: "rect" }]}
           zoomMax={1.6}
-          colorMarco={v.trat === "cristal" ? "#0B1233" : v.sup}
+          colorMarco={v.trat === "cristal" ? marca.colores.sombraCalida : v.sup}
           colorBorde={`${v.texto}24`}
           colorAnotacion={v.acento}
         >
