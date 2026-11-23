@@ -93,7 +93,7 @@ Plan en el VPS de Bodega o en este equipo, con versión fijada a un commit (est�
    propio arma la cama de sonido con las reglas de contención (un sonido por gesto, ≤ 1 riser y ≤ 2 whoosh largos
    por pieza, ~10 gestos por 10 s, nada pequeño a < 0,25 s de un golpe, la música baja 6–12 dB antes del golpe).
 2. **Fase B (escuchar):** crítica y línea de tiempo de audio tras cada render final, con un perfil propio hecho
-   con las mejores piezas de Alexander en lugar de los films de lanzamiento.
+   con las mejores piezas publicadas de Bodega en lugar de los films de lanzamiento.
 3. **Fase C (héroes):** sonidos grabados con licencia (ElevenLabs SFX) para stings, golpes y ambientes.
 
 ## 6. Backlog priorizado

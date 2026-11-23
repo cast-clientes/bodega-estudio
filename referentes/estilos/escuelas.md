@@ -1,7 +1,7 @@
 # Catálogo de estilos y escuelas de motion (crudo)
 
-Investigación para Master Motion, 2026-11-07. Propósito: tener un menú de direcciones de arte para variar las piezas
-de El Master IA (redes, anuncios, explainers, VSL, lanzamientos) sin caer siempre en el mismo look.
+Investigación de Master Motion (2026-11-07), base de Bodega Estudio. Propósito: tener un menú de direcciones de arte
+para variar las piezas de Bodega de Belleza (redes, anuncios, explainers, VSL, lanzamientos) sin caer siempre en el mismo look.
 
 Cómo leer las fichas:
 - **Señales medibles** son rangos de trabajo para arrancar el storyboard, no leyes. Donde un número viene de una fuente
@@ -64,7 +64,7 @@ marca.
   barra a la Bass).
 - Sonido: percusivo, clicks y golpes secos alineados a cada cambio.
 
-**Rinde en:** lanzamientos, teasers, intros de marca, anuncios de 6–15 s, frases manifiesto de El Master IA, VSL en
+**Rinde en:** lanzamientos, teasers, intros de marca, anuncios de 6–15 s, frases manifiesto de la marca, VSL en
 los bloques de promesa. **No rinde en:** explicaciones largas con mucho dato (fatiga), testimonios, contenido emocional
 cálido.
 
@@ -113,7 +113,7 @@ Motion: la prioridad es siempre la evidencia visual.
   de documento a documento.
 - Sonido: música ambiental baja, SFX de papel, plumón, sellos, clic de pin.
 
-**Rinde en:** explainers de IA para El Master IA, "cómo funciona X", noticias (EcomNoticias), VSL largos en el tramo de
+**Rinde en:** explainers de producto, "cómo funciona X", noticias, VSL largos en el tramo de
 "por qué pasa esto". **No rinde en:** anuncios de 6 s, lanzamientos de producto brillante, contenido aspiracional.
 
 **Cómo se produce.**
@@ -154,7 +154,7 @@ captions grandes).
   por bloque.
 - Estructura: gancho en el primer frame, sin intro ni logo; el documento de MrBeast insiste en el primer minuto.
 
-**Rinde en:** Reels/Shorts/TikTok de El Master IA, clips de podcast, anuncios UGC, cortes de VSL para tráfico frío.
+**Rinde en:** Reels/Shorts/TikTok de Bodega, clips de podcast, anuncios UGC, cortes de VSL para tráfico frío.
 **No rinde en:** piezas de marca premium, lanzamientos de producto con estética cuidada, explainers que necesitan que el
 espectador piense (la sobrecarga mata la comprensión).
 
@@ -194,7 +194,7 @@ encima. La composición es vertical por bloques, el texto vive en una franja seg
 - Transiciones: *swipe* vertical, apilado de tarjetas, split arriba/abajo.
 - Sonido: pensado para verse en mudo (captions siempre) y para golpear con audio.
 
-**Rinde en:** todo lo social de El Master IA, anuncios Meta/TikTok, teasers de lanzamiento. **No rinde en:** VSL de
+**Rinde en:** todo lo social de Bodega, anuncios Meta/TikTok, teasers de lanzamiento. **No rinde en:** VSL de
 escritorio, explainers con gráficas anchas (timelines, mapas horizontales) que piden 16:9 o 1:1.
 
 **Cómo se produce.**
@@ -442,7 +442,7 @@ punto = una persona). El movimiento revela la comparación en el orden en que se
 - Transiciones: la gráfica se transforma en la siguiente (barra → punto en mapa); escala que cambia con animación.
 - Sonido: discreto; un tono o golpe cuando aparece la cifra clave.
 
-**Rinde en:** explainers con datos de IA, VSL en la parte de prueba, EcomNoticias, reportes, contenido de autoridad.
+**Rinde en:** explainers con datos de IA, VSL en la parte de prueba, reportes, contenido de autoridad.
 **No rinde en:** teasers sin datos, anuncios de 6 s (no da tiempo a leer).
 
 **Cómo se produce.**
@@ -649,7 +649,7 @@ cromo, letras burbuja y rejillas.
 - Sonido: sintes brillantes, pads aireados, *sparkle* SFX.
 
 **Rinde en:** contenido de música, moda, lanzamientos dirigidos a Gen Z, stickers/badges animados. **No rinde en:** la
-marca El Master IA en su registro de autoridad, B2B, explainers (y choca de frente con la regla anti-glow neón de
+marca en registro de autoridad, B2B, explainers (y choca de frente con la regla anti-glow neón de
 `kb/10-anti-look-ia.md`: usar solo con brief que lo pida y el neón como acento, nunca como halo).
 
 **Cómo se produce.**
@@ -688,7 +688,7 @@ analógica), Processing/p5.js, la demoscene, y hoy Cavalry y el creative coding.
 - Cámara: 2D o 3D ortográfica.
 - Sonido: electrónica, glitch suave, sonificación del dato.
 
-**Rinde en:** contenido de IA y tecnología de El Master IA (es literalmente "código haciendo arte"), intros de marca,
+**Rinde en:** contenido de tecnología (es literalmente "código haciendo arte"), intros de marca,
 fondos de VSL, visualizar "el modelo pensando", demos de IA Master Tech. **No rinde en:** historias emocionales con
 personas, explainers que necesitan ilustración concreta.
 

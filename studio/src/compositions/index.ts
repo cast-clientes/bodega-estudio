@@ -1,5 +1,6 @@
 import type { Formato } from "../lib/formatos";
 import { BodegaHumo, BODEGA_HUMO_DURACION } from "./BodegaHumo";
+import { BodegaIcono } from "./BodegaIcono";
 import { presetCompositions } from "./Presets";
 import { AuditMalo, AUDIT_MALO_DURATION } from "./tests/AuditMalo";
 import { KitAnotacion, KIT_ANOTACION_DURACION } from "./tests/KitAnotacion";
@@ -16,6 +17,8 @@ type Pieza = { id: string; componente: React.FC; duracion: number; formatos: rea
 export const composiciones: Pieza[] = [
   // Prueba de humo del estudio (scripts/humo.sh).
   { id: "Bodega-Humo", componente: BodegaHumo, duracion: BODEGA_HUMO_DURACION, formatos: ["vertical", "horizontal"] },
+  // Ícono del plugin (.claude-plugin/icon.png): un cuadro quieto.
+  { id: "Bodega-Icono", componente: BodegaIcono, duracion: 1, formatos: ["cuadrado"] },
   // Catálogo de presets en 16:9 (se adaptan a cualquier formato con useEscala).
   ...presetCompositions.map((p) => ({ id: p.id, componente: p.component, duracion: p.durationInFrames, formatos: ["horizontal"] as const })),
   // Escena de prueba del motor de explainers (lib/timeline, rig, mundo, anclas, trayecto, blur).

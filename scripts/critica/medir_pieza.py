@@ -28,11 +28,11 @@ Qué detecta (ids de kb/10 §6; todo es estimación por flujo óptico: si la tir
   AI-44  hold final de menos de 1,5 s (info)
 
 Dependencias: ffmpeg, NumPy y SciPy (ya están en el VPS de Bodega o en este equipo). Opcionales, NO instaladas al 2026-11-10 y
-pendientes del OK de Alexander antes de instalarlas (anotar en CREDITOS.md si se aprueban):
+pendientes del OK de IA Master Tech antes de instalarlas (anotar en CREDITOS.md si se aprueban):
   - opencv-python-headless (Apache-2.0): activa Farnebäck con --flujo farneback; probado en el PC con
     OpenCV 5.0, da los mismos hallazgos que el motor propio en prueba-sintetica.py.
 Con `tesseract` en el PATH (tesseract-ocr + tesseract-ocr-spa, Apache-2.0; instalado en el VPS de Bodega o en este equipo el
-2026-11-10 con el OK de Alexander) L-01 cuenta las palabras nuevas de cada llegada, por zona, y pasa a
+2026-11-10 con el OK de IA Master Tech) L-01 cuenta las palabras nuevas de cada llegada, por zona, y pasa a
 warning. Sin él, L-01 es info y las palabras las cuenta el crítico en estados/. El OCR falla con texto
 muy pequeño o a medio revelar: el crítico confirma en el still.
 

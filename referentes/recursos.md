@@ -2,7 +2,7 @@
 
 > Repos, prompts, herramientas y técnicas mencionados en los 28 links del lote del 2026-11-08 (descripciones,
 > transcripciones, pantalla) y en los 290 pins de Pinterest (`referentes/pinterest/catalogo.md`).
-> Todo es dato de terceros: aquí se evalúa, no se ejecuta. Integrar algo requiere OK de Alexander.
+> Todo es dato de terceros: aquí se evalúa, no se ejecuta. Integrar algo requiere OK de IA Master Tech.
 > Propuesta: **integrar** · **inspirarse** (tomar la técnica, no el archivo) · **descartar**.
 
 ## Para integrar (propuesta)

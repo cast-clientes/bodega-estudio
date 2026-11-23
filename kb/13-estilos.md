@@ -50,8 +50,9 @@ BL = Blender (el VPS de Bodega), DB = dibujo a mano, FX = material físico/escan
 5+13 (marca personal con carácter), 18+1 (IA con tipografía), 6 doodle + 3 (talking head con énfasis dibujado).
 **Chocan:** 12+16, 20+2, 15+2, y cualquier mezcla de épocas analógicas (VHS + CRT + pixel + cromo).
 
-**Para El Master IA (registro de autoridad):** base 16 o 1 con acento 18 en lanzamientos; 2 + 11 en explainers;
-3 + 4 en reels; 5/13 cuando la pieza es opinión personal. 20 queda fuera salvo campaña específica.
+**Para Bodega de Belleza (provisional hasta F3):** 3 + 4 en reels de producto, 2 + 11 en explicaciones de
+producto, 16 o 1 con acento 18 en lanzamientos y campañas. Lo que mida `skills/estilo-bodega` con el material de Bodega
+manda sobre esta línea.
 
 ## 2. Técnicas nuevas para la librería (de librerías y showcases)
 
@@ -108,7 +109,7 @@ Con evidencia de catálogos de plantillas (detalle y URLs en `referentes/estilos
 
 ## 5. Backlog de presets por estilo
 
-Prioridad por cuánto amplía el rango de El Master IA con el stack actual (todo Remotion salvo indicación):
+Prioridad por cuánto amplía el rango de Bodega de Belleza con el stack actual (todo Remotion salvo indicación):
 
 - **P1 (hecho, 2026-11-07):** `posterizeTime` + `semilla` en `lib/`; ScrambleResolve; StretchRepeater; VariableAxisType; BoilLine;
   RisoLayer; BayerDither; MapTrace (editorial); WordWindowCaption + PunchIn (retención).

@@ -11,7 +11,7 @@
    `scripts/referentes/medir.py`: `medicion.json` (cortes exactos, planos, ráfagas de movimiento con forma estimada,
    golpes de audio, % de cortes sobre golpe, bpm) y `tiras/corte_NN.jpg` (±0,5 s a fps completo por corte).
 2. **Analizar** con `agents/analista-referencias.md` en modo `receta`: beats mapeados a presets del estudio y la
-   lista de props de la plantilla. La receta pasa por Alexander antes de construir.
+   lista de props de la plantilla. La receta pasa por la persona que pidió la plantilla antes de construir.
 3. **Construir**: copiar `studio/src/plantillas/molde/` a `plantillas/<id>/`, ajustarla a la receta y registrarla en
    `plantillas/index.ts`. Si un beat pide `nuevo:<Preset>`, ese preset se hace aparte con su still y manifest
    (regla de `kb/13` §5).

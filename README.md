@@ -47,7 +47,7 @@ scripts/doctor.sh     revisión del entorno
 scripts/humo.sh       prueba de render de 5 s
 studio/               Remotion: marca de Bodega, kit de movimiento, presets, plantillas
 kb/                   criterio de motion (anti-look-IA, tiempos, tipografía, sonido…)
-skills/               director, plantillas, estilo-bodega, tipografía cinética, montaje
+skills/               director de motion, plantillas y estilo-bodega
 agents/               analista-referencias y critico-motion
 referentes/bodega/    fichas medidas del material de Bodega y de la categoría
 ops/                  Docker para el VPS de Bodega
@@ -56,7 +56,12 @@ trabajo/              material del cliente y temporales (fuera de git)
 
 ## Instalar
 
-Ver [INSTALAR.md](INSTALAR.md).
+```
+/plugin marketplace add cast-clientes/bodega-estudio
+/plugin install bodega-estudio@bodega-estudio
+```
+
+Antes hay que clonar el estudio y sus programas: paso a paso en [INSTALAR.md](INSTALAR.md).
 
 ## Fases
 
