@@ -282,7 +282,7 @@ const scenes: Record<string, React.FC> = {
   ),
   LogoSting: () => (
     <Stage>
-      <LogoSting wordmark="BODEGA DE BELLEZA" tagline="Bodega Estudio" delay={6} />
+      <LogoSting wordmark="Bodega de Belleza" logo={staticFile(marca.logos.sobreOscuro)} tagline="Bodega Estudio" delay={6} />
     </Stage>
   ),
   SplitReveal: () => (
